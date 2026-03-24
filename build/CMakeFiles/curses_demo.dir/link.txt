@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/curses_demo.dir/src/main.c.o CMakeFiles/curses_demo.dir/src/ui.c.o -o curses_demo  -lcurses /usr/lib/x86_64-linux-gnu/libform.so 

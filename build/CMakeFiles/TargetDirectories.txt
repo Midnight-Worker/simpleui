@@ -1,0 +1,3 @@
+/home/maik/sandbox/simpleui/build/CMakeFiles/curses_demo.dir
+/home/maik/sandbox/simpleui/build/CMakeFiles/edit_cache.dir
+/home/maik/sandbox/simpleui/build/CMakeFiles/rebuild_cache.dir
